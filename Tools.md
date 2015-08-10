@@ -6,7 +6,7 @@
 
 ## General
 
-### Compiler options
+### Compiler options (gcc)
 
 See https://github.com/jrfonseca/gprof2dot: 
 Use 
