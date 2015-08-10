@@ -9,7 +9,11 @@
 ### Compiler options
 
 See https://github.com/jrfonseca/gprof2dot: 
-Use -g -fno-omit-frame-pointer. Additionally, use pass these options to disable those particular optimizations:
+Use 
+* -g : produce debugging information
+* -fno-omit-frame-pointer : use the frame pointer (frame pointer usage is disabled by default in some architectures like x86_64 and for some optimization levels; it is impossible to walk the call stack without it)
+
+Additionally, use pass these options to disable those particular optimizations:
 * -fno-inline-functions : do not inline functions into their parents (otherwise the time spent on these functions will be attributed to the caller)
 * -fno-inline-functions-called-once : similar to above
 * -fno-optimize-sibling-calls : do not optimize sibling and tail recursive calls (otherwise tail calls may be attributed to the parent function)
