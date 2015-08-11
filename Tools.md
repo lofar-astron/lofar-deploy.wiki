@@ -53,8 +53,12 @@ Note: When I used PAPI, it did not work! So I build it without PAPI support for 
 
 $ export PATH=$PATH:\<hpctoolkit-install\>/bin
 
+Usage:     
 To see support events: $ hpcrun -L   
-Without PAPI those are only: 
+Without PAPI those are only: REALTIME, CPUTIME, WALLCLOCK, GA, IO, MEMLEAK, PTHREAD_WAIT, RETCNT, SYNC. (See '$hpcrun -L' for information.)    
+
+
+
 
 
 # Visualization
