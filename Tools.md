@@ -34,24 +34,24 @@ If the granularity is still too low, you may pass these options to achieve finer
 
 See: http://hpctoolkit.org/ and http://hpctoolkit.org/software-instructions.html
 
-CentOS 7: 
+CentOS 7:     
 $ yum -y install make gcc gcc-c++ svn cmake autoconf patch openmpi-devel binutils-devel papi-devel
-Note: PAPI is desirable for peerforance counters; however, I could not make it run with PAPI support yet. (Likely a permissions problem.)
+Note: PAPI is desirable for performance counters; however, I could not make it run with PAPI support yet. (Likely a permissions problem.)
 
 $ svn co http://hpctoolkit.googlecode.com/svn/externals hpctoolkit-externals    
 cd hpctoolkit-externals    
 $ mkdir BUILD && cd BUILD    
-../configure [CC=\<c-compiler\>] [CXX=<c++-compiler>] --prefix=<hpctoolkit-externals-install>    
+../configure [CC=\<c-compiler\>] [CXX=\<c++-compiler\>] --prefix=\<hpctoolkit-externals-install\>    
 $ make install; make clean    
 
 $ svn co http://hpctoolkit.googlecode.com/svn/trunk hpctoolkit    
 $ cd hpctoolkit    
 $ mkdir BUILD && cd BUILD     
-$ ../configure [--with-mpi=/usr/lib64/openmpi] [MPICXX=/usr/lib64/openmpi/bin/mpic++] --prefix=<hpctoolkit-install> --with-externals=<hpctoolkit-externals-install> [--with-papi=/usr]     
+$ ../configure [--with-mpi=/usr/lib64/openmpi] [MPICXX=/usr/lib64/openmpi/bin/mpic++] --prefix=\<hpctoolkit-install\> --with-externals=\<hpctoolkit-externals-install\> [--with-papi=/usr]     
 $ make install    
 Note: When I used PAPI, it did not work! So I build it without PAPI support for now.
 
-$ export PATH=$PATH:<hpctoolkit-install>bin/
+$ export PATH=$PATH:\<hpctoolkit-install\>/bin
 
 To see support events: $ hpcrun -L   
 Without PAPI those are only: 
