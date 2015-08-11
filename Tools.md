@@ -84,7 +84,7 @@ $ hpcrun -e WALLCLOCK \<program\> \<program-agrs\>
 
 link: https://github.com/jrfonseca/gprof2dot
 
-# CentOS 7:    
+### CentOS 7:    
 $ yum -y install python graphviz    
 $ rpm -iUvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noarch.rpm     
 $ yum -y install python-pip    
