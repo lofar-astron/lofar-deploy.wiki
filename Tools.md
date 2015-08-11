@@ -41,7 +41,7 @@ Note: PAPI is desirable for peerforance counters; however, I could not make it r
 $ svn co http://hpctoolkit.googlecode.com/svn/externals hpctoolkit-externals    
 cd hpctoolkit-externals    
 $ mkdir BUILD && cd BUILD    
-../configure [CC=<c-compiler>] [CXX=<c++-compiler>] --prefix=<hpctoolkit-externals-install>    
+../configure [CC=\<c-compiler\>] [CXX=<c++-compiler>] --prefix=<hpctoolkit-externals-install>    
 $ make install; make clean    
 
 $ svn co http://hpctoolkit.googlecode.com/svn/trunk hpctoolkit    
