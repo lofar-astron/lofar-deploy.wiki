@@ -24,7 +24,15 @@ If the granularity is still too low, you may pass these options to achieve finer
 * -fno-default-inline : do not make member functions inline by default merely because they are defined inside the class scope
 * -fno-inline : do not pay attention to the inline keyword Note however that with these last options the timings of functions called many times will be distorted due to the function call overhead. This is particularly true for typical C++ code which expects that these optimizations to be done for decent performance.
 
-## Rights to be granted
+## Miscellaneous (rights to be granted) 
+
+### Test suite:    
+http://www.nist.gov/itl/ssd/cs/software-performance.cfm
+
+### Settings:    
+Use '$ echo 0 > /proc/sys/kernel/perf_cpu_time_max_percent' for throttling problem.    
+Use '$ echo -1> /proc/sys/kernel/perf_event_paranoid' for rights for perf_events.    
+
 
 
 ## Debug symbols to be installed
