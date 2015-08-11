@@ -35,7 +35,7 @@ If the granularity is still too low, you may pass these options to achieve finer
 See: http://hpctoolkit.org/ and http://hpctoolkit.org/software-instructions.html
 
 CentOS 7:     
-$ yum -y install make gcc gcc-c++ svn cmake autoconf patch openmpi-devel binutils-devel papi-devel
+$ yum -y install make gcc gcc-c++ svn cmake autoconf patch openmpi-devel binutils-devel papi-devel      
 Note: PAPI is desirable for performance counters; however, I could not make it run with PAPI support yet. (Likely a permissions problem.)
 
 $ svn co http://hpctoolkit.googlecode.com/svn/externals hpctoolkit-externals    
