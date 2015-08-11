@@ -32,7 +32,7 @@ If the granularity is still too low, you may pass these options to achieve finer
 
 ## oprofile
 
-# CentOS7
+### CentOS7
 
 Install version 0.9.9:    
 $ yum -y install oprofile    
