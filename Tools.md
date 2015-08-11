@@ -67,3 +67,8 @@ $ hpcrun -e WALLCLOCK \<program\> \<program-agrs\>
 ## gprof2dot
 
 link: https://github.com/jrfonseca/gprof2dot
+
+
+## hpcviewer  
+
+To present the result from 'hpctoolkit'. See http://hpctoolkit.org/software.html for binary packages. 
