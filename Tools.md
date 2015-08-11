@@ -49,7 +49,7 @@ $ cd hpctoolkit
 $ mkdir BUILD && cd BUILD     
 $ ../configure --with-mpi=/usr/lib64/openmpi MPICXX=/usr/lib64/openmpi/bin/mpic++ --prefix=\<hpctoolkit-install\> --with-externals=\<hpctoolkit-externals-install\> [--with-papi=/usr]     
 $ make install    
-Note: When I used PAPI, it did not work! So I build it without PAPI support for now.
+Note: When I used PAPI, it compiled, but 'hpcrun' did *not* work! So I build it without PAPI support for now.
 
 $ export PATH=$PATH:\<hpctoolkit-install\>/bin
 
