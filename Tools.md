@@ -57,6 +57,7 @@ Usage:
 To see support events: $ hpcrun -L   
 Without PAPI those are only: REALTIME, CPUTIME, WALLCLOCK, GA, IO, MEMLEAK, PTHREAD_WAIT, RETCNT, SYNC. (See '$hpcrun -L' for information.)    
 
+$ hpcrun -e WALLCLOCK \<program\> \<program-agrs\>    
 
 
 
