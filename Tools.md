@@ -38,18 +38,18 @@ CentOS 7:
 $ yum -y install make gcc gcc-c++ svn cmake autoconf patch openmpi-devel binutils-devel papi-devel
 Note: PAPI is desirable for peerforance counters; however, I could not make it run with PAPI support yet. (Likely a permissions problem.)
 
-General:
-$ svn co http://hpctoolkit.googlecode.com/svn/externals hpctoolkit-externals
-cd hpctoolkit-externals
-$ mkdir BUILD && cd BUILD
-../configure [CC=<c-compiler>] [CXX=<c++-compiler>] --prefix=<hpctoolkit-externals-install>
-$ make install; make clean
+General:    
+$ svn co http://hpctoolkit.googlecode.com/svn/externals hpctoolkit-externals    
+cd hpctoolkit-externals    
+$ mkdir BUILD && cd BUILD    
+../configure [CC=<c-compiler>] [CXX=<c++-compiler>] --prefix=<hpctoolkit-externals-install>    
+$ make install; make clean    
 
-$ svn co http://hpctoolkit.googlecode.com/svn/trunk hpctoolkit
-$ cd hpctoolkit
-$ mkdir BUILD && cd BUILD
-$ ../configure [--with-mpi=/usr/lib64/openmpi] [MPICXX=/usr/lib64/openmpi/bin/mpic++] --prefix=/home/opt/hpctoolkit --with-externals=<hpctoolkit-externals-install> [--with-papi=/usr]
-$ make install
+$ svn co http://hpctoolkit.googlecode.com/svn/trunk hpctoolkit    
+$ cd hpctoolkit    
+$ mkdir BUILD && cd BUILD     
+$ ../configure [--with-mpi=/usr/lib64/openmpi] [MPICXX=/usr/lib64/openmpi/bin/mpic++] --prefix=/home/opt/hpctoolkit --with-externals=<hpctoolkit-externals-install> [--with-papi=/usr]     
+$ make install    
 Note: When I used PAPI, it did not work! So I build it without PAPI support for now.
 
 
