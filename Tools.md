@@ -69,7 +69,7 @@ Note: When I used PAPI, it compiled, but 'hpcrun' did *not* work! So I build it 
 
 $ export PATH=$PATH:\<hpctoolkit-install\>/bin
 
-Usage:     
+### Usage:     
 To see support events: $ hpcrun -L   
 Without PAPI those are only: REALTIME, CPUTIME, WALLCLOCK, GA, IO, MEMLEAK, PTHREAD_WAIT, RETCNT, SYNC. (See '$hpcrun -L' for information.)    
 
@@ -90,7 +90,7 @@ $ rpm -iUvh http://dl.fedoraproject.org/pub/epel/7/x86_64/e/epel-release-7-5.noa
 $ yum -y install python-pip    
 $ pip install gprof2dot     
 
-Usage: 
+### Usage:    
 $ perf script | gprof2dot -f perf -s | dot -Tpdf -o output.pdf      
 $ opreport -cgf | gprof2dot -f oprofile -s | dot -Tpdf -o output.pdf       
 
