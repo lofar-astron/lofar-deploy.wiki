@@ -32,6 +32,20 @@ If the granularity is still too low, you may pass these options to achieve finer
 
 ## oprofile
 
+# CentOS7
+
+Install version 0.9.9:    
+$ yum -y install oprofile    
+
+Alternatively:    
+$ yum -y install make gcc gcc-c++ popt-devel binutils-devel wget   
+$ wget http://downloads.sourceforge.net/project/oprofile/oprofile/oprofile-1.1.0/oprofile-1.1.0.tar.gz    
+$ tar xf oprofile-1.1.0.tar.gz    
+$ cd oprofile-1.1.0    
+$ ./configure [--prefix=${INSTALLDIR}/oprofile-1.1.0]    
+$ make; make install    
+If used --prefix option, $ export PATH=$PATH:${INSTALLDIR}/oprofile-1.1.0/bin/
+
 ## hpctoolkit
 
 See: http://hpctoolkit.org/ and http://hpctoolkit.org/software-instructions.html
