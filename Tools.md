@@ -24,6 +24,9 @@ If the granularity is still too low, you may pass these options to achieve finer
 * -fno-default-inline : do not make member functions inline by default merely because they are defined inside the class scope
 * -fno-inline : do not pay attention to the inline keyword Note however that with these last options the timings of functions called many times will be distorted due to the function call overhead. This is particularly true for typical C++ code which expects that these optimizations to be done for decent performance.
 
+## Rights to be granted
+
+
 ## perf
 
 
