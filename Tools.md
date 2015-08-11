@@ -27,12 +27,22 @@ If the granularity is still too low, you may pass these options to achieve finer
 ## Rights to be granted
 
 
+## Debug symbols to be installed
+
+
+
 ## perf
+
+### CentOS 7:   
+
+$ yum -y install perf
+
+
 
 
 ## oprofile
 
-### CentOS7
+### CentOS 7:
 
 Install version 0.9.9:    
 $ yum -y install oprofile    
