@@ -50,7 +50,7 @@ If used --prefix option, $ export PATH=$PATH:${INSTALLDIR}/oprofile-1.1.0/bin/
 
 See: http://hpctoolkit.org/ and http://hpctoolkit.org/software-instructions.html
 
-CentOS 7:     
+### CentOS 7:     
 $ yum -y install make gcc gcc-c++ svn cmake autoconf patch openmpi-devel binutils-devel papi-devel      
 Note: PAPI is desirable for performance counters; however, I could not make it run with PAPI support yet. (Likely a permissions problem.)
 
