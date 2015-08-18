@@ -1,0 +1,2 @@
+# Instructions on building the LOFA R&D docker containers
+The code in this repository has been written so that one can create both a docker container running the LOFAR software in a given Linux distribution, and to create a build script for a given operating system. This page we cover the building of Docker containers. For build scripts, see [[this page]]
