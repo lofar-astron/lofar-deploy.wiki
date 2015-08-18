@@ -111,9 +111,7 @@ $ hpcrun -e WALLCLOCK \<program\> \<program-agrs\>
 
 ## Likwid: https://code.google.com/p/likwid/
 
-# likwid-perfscope
-
-https://github.com/rrze-likwid/likwid/wiki/likwid-perfscope
+### likwid-perfscope: https://github.com/rrze-likwid/likwid/wiki/likwid-perfscope
 
 
 ## Scalasca: http://www.scalasca.org
