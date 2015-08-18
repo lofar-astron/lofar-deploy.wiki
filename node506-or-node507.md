@@ -1,4 +1,4 @@
-# node506 or node507
+# Software
 
 ## Request to have available (global or local)
 
@@ -11,12 +11,13 @@
 ## Changed settings
 
 
-## Tools 
+# Tools 
 
 
-### perf
+## perf
 
-Example run:     
+# Example run for call graph:
+     
 $ perf record -e cpu-cycles -c 10000000 -o filename.data --call-graph dwarf <./executable>    
 $ perf script -i filename.data | gprof2dot.py -w -f perf -s --total=callstacks -o outputfile.dot     
 $ dot -Tpdf outputfile.dot -o outputfile.pdf     
