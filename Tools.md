@@ -56,7 +56,7 @@ $ git clone https://github.com/andikleen/pmu-tools.git
 
 ### Usage examples
 
-$ perf stat -I1000 -x, ./program.exe &> outfile.txt    
+$ perf stat -I1000 -x, ./program.exe [args] &> outfile.txt    
 $ interval-plot.py outfile.txt
 
 
