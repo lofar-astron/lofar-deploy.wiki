@@ -46,6 +46,18 @@ http://www.nist.gov/itl/ssd/cs/software-performance.cfm
 
 $ yum -y install perf
 
+## pmu-utils
+
+"Collection of tools for profile collection and performance analysis on Intel CPUs on top of Linux perf."
+
+### Install
+
+$ git clone https://github.com/andikleen/pmu-tools.git
+
+### Usage examples
+
+$ perf stat -I1000 -x, <./program> &> outfile.txt
+$ interval-plot.py outfile.txt
 
 
 
