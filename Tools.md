@@ -113,6 +113,11 @@ $ hpcrun -e WALLCLOCK \<program\> \<program-agrs\>
 
 ### likwid-perfscope: https://github.com/rrze-likwid/likwid/wiki/likwid-perfscope
 
+Needs feedGnuplot:     
+http://search.cpan.org/~dkogan/feedgnuplot-1.34/bin/feedgnuplot    
+https://github.com/dkogan/feedgnuplot     
+
+
 
 ## Scalasca: http://www.scalasca.org
 
