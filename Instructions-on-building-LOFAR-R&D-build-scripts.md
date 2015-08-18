@@ -1,0 +1,2 @@
+# Instructions on building the LOFAR software using a build script
+The code in this repository has been written so that one can create both a docker container running the LOFAR software in a given Linux distribution, and to create a build script for a given operating system. This page we cover the building of the software using a build script. For build scripts, see [[Instructions on building LOFAR R&D docker containers]]
