@@ -107,7 +107,15 @@ Without PAPI those are only: REALTIME, CPUTIME, WALLCLOCK, GA, IO, MEMLEAK, PTHR
 $ hpcrun -e WALLCLOCK \<program\> \<program-agrs\>    
 
 
-## Likwid
+## Likwid: https://code.google.com/p/likwid/
+
+
+## TAU: http://tau.uoregon.edu
+
+Bright Cluster Manager: http://www.brightcomputing.com/HPC-Cluster-Debuggers-Profilers
+
+
+
 
 
 # Visualization
