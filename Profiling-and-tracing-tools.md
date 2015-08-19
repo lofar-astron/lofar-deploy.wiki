@@ -41,7 +41,7 @@ http://www.nist.gov/itl/ssd/cs/software-performance.cfm
 '$ echo -1 > /proc/sys/kernel/perf_event_paranoid' for rights for perf_events.    
 '$ echo 0 > /proc/sys/kernel/perf_cpu_time_max_percent' for throttling problem. See README of test suite http://www.nist.gov/itl/ssd/cs/software-performance.cfm.  
 
-## Debug symbols to be installed
+## Debug symbols 
 
 
 
