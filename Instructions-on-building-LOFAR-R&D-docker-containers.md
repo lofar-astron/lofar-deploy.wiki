@@ -1,5 +1,5 @@
 # Instructions on building the LOFAR R&D docker containers
-One can create both a docker container running the LOFAR software in a given Linux distribution, or one create a build script for a given operating system. This page covers the former. For build scripts, see [[Instructions on building LOFAR using build scripts]].
+One can create both a docker container running the LOFAR software in a given Linux distribution, or one create a build script for a soecific operating system. This page covers the former. For build scripts, see [[Instructions on building LOFAR using build scripts]].
 
 ## Checking out the repository
 First, check out the repository using the following command:
