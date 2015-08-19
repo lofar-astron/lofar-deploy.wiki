@@ -38,7 +38,7 @@ Everything will be installed in the folder _${INSTALLDIR}_.
 
 `cd ${INSTALLDIR}/log4cplus/build/gnu_opt`
 
-Please be aware that for the lofar tests it is assumed that your machine runs an ssh server and that you can log in to it using your user name without using a password (i.e. using public/private keys). For the tests for casacore, you should not be logged in as root or several tests will fail.
+Note: The lofar tests assume that your machine runs an ssh server and that you can log into it using your user name without using a password (i.e. using public/private keys). For casacore tests, you should not be logged in as root or several tests will fail.
 
 
 
