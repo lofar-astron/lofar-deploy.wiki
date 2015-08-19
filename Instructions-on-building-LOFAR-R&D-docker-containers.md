@@ -7,7 +7,9 @@ First, check out the repository using the following command:
 `git clone https://github.com/lofar-astron/lofar-profiling`.
 
 ## Create the build script
-In the base directory of the repository (called *lofar-profiling*, if you checked it out as above) you find several directories. To get to the directory of the operating system you want to create a Docker container for, first go to the directory that indicate the package management file type that corresponds to the operating system for which you ant to create the Docker container (currently deb and rpm). Then, go to the directory corresponding to the name of the operating system in which you will find a directory with the version number. So if for example you would like to create a Docker container for ubuntu 14.04 (which is the only operating system supported by ASTRON software support) do:
+In the base directory of the repository (called *lofar-profiling*, if you checked it out as above) you find several directories. To create a Docker container:     
+1. Go to the directory that indicates the package management file type corresponding to the operating system for which you ant to create the container (currently deb and rpm).     
+2. Go to the directory corresponding to the name of the operating system in which you will find a directory with the version number. For example, if you would like to create a Docker container for ubuntu 14.04 (which is the only operating system supported by ASTRON software support) do:
 
 `cd deb/ubuntu/14.04`.
 
