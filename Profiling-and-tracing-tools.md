@@ -7,7 +7,7 @@ Update: oprofile spurious recusion bug has been solved; gcc 4.8 uses DWARF-4 by 
 
 * Jeff Layton - Profiling Is the Key to Survival; url: http://www.admin-magazine.com/HPC/Articles/Profiling-Is-the-Key-to-Survival
 
-* Problems profiling OpenMP code: http://www.compunity.org/futures/omp-api.html
+* Problems profiling OpenMP code: http://www.compunity.org/futures/omp-api.html and http://www.cs.rice.edu/~johnmc/papers/HPCToolkit-OpenMP-ICS-2013.pdf
 
 ## General
 
