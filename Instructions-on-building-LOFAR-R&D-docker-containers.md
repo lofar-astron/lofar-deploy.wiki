@@ -17,20 +17,20 @@ In this directory type:
 
 `make build`.
 
-A Dockerfile will be created and if Docker is installed correctly on your system, the building of the image will immediately start. The container that will be built will be called _lofar-OS-VERSION_ where OS should be substituted by the name of the Linux distribution in lower case (in our example _ubuntu_) and VERSION should be substituted by the distribution version number (in our case _14.04_).
+A Dockerfile is created and, if Docker is installed correctly on your system, the image is build immediately. The container is called _lofar-OS-VERSION_, where OS is substituted by the name of the Linux distribution in lower case (in our example _ubuntu_) and VERSION is substituted by the distribution version number (in our case _14.04_).
 
 ## Using the container
-It goes far beyond the scope of this document to give an extensive overview of the ways you can run a Docker container. For this we refer to the [Docker documentation](https://docs.docker.com/userguide/usingdocker/). Here we will give a few basic examples to get started.
+It goes far beyond the scope of this document to give an extensive overview of the ways you can run a Docker container. For this we refer to the [Docker documentation](https://docs.docker.com/userguide/usingdocker/). Here we give a few basic examples to get started.
 
-To start a contained using on the image that was just created, type:
+To start a container using the just created image, type:
 
 `docker run -it lofar-OS-VERSION /bin/bash`
 (please see above for the substitutions of the OS and VERSION parameter). 
 
-A terminal will start. The lofar software will be installed in /home/lofar/opt/lofar directory. To run the tools, first source the _lofarinit.sh_ file in this directory. Now you are ready to go.
+A terminal starts. The lofar software is installed in */home/lofar/opt/lofar*. To run the tools, first source the _lofarinit.sh_ file in this directory. Now you are ready to go!    
 
-It may be handy to map a folder of the machine on which you run Docker (the host) to the container so that you don't have to copy data in and out of the container. This can be attained using the -v flag, in the following way
+It may be handy to map a folder of the machine on which you run Docker (the host) to the container so that you don't have to copy data in and out of the container. This can be attained using the -v flag in the following way
 
 `docker run -v/scratch/mygreatdata:/local -it lofar-OS-VERSION /bin/bash`
 
-In this example, the folder _/scratch/mygreatdata_ on the host will mapped inside the Docker container at _/local_. Please note that since the Docker container shares the Linux kernel with the host operating system, user management is a bit complex and conflicts of ownership may arise because the user id of the user inside the docker container may not correspond to the user id of the user (or any user for that matter) on the host. To partly circumvent this, the user _lofar_ in the Docker container has been created by using the user id of the user who built the container. Any file created in the shared directory will therefore be owned by the user who originally built the container (unless of course, you change the user id by hand later on).
+In this example, the folder _/scratch/mygreatdata_ on the host is mapped inside the Docker container at _/local_. Please note that, since the Docker container shares the Linux kernel with the host operating system, user management is a bit complex and conflicts of ownership may arise because the user ID of the user inside the docker container may not correspond to the user id of the user (or any user for that matter) on the host. To partly circumvent this, the user _lofar_ in the Docker container has been created by using the user id of the user who built the container. Any file created in the shared directory will therefore be owned by the user who originally built the container (unless of course, you change the user id by hand later on).
