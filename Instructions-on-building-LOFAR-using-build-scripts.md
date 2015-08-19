@@ -7,7 +7,7 @@ First, check out the repository using the following command:
 `git clone https://github.com/lofar-astron/lofar-profiling`.
 
 ## Create the build script
-In the base directory of the repository (called *lofar-profiling*, if you checked it out as above) you find several directories. To get to the directory of the operating system you want a build script for:    
+In the base directory of the repository (called *lofar-profiling*, if you checked it out as above) you find several directories. To create a build script for the operating system you want and install the LOFAR software:    
 1. Go to the directory that indicate the package management filetype that corresponds to your operating system (currently deb and rpm).     
 2. Go to the directory corresponding to the name of the operating system in which you will find a directory with the version number. So if, for example, you would like to create a build script for ubuntu 14.04 (which is the only operating system supported by ASTRON software support) do:
 
