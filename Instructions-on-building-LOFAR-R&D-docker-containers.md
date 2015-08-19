@@ -24,7 +24,7 @@ It goes far beyond the scope of this document to give an extensive overview of t
 
 To start a container using the just created image, type:
 
-`docker run -it lofar-OS-VERSION /bin/bash`
+`docker run -it lofar-OS-VERSION /bin/bash`     
 (please see above for the substitutions of the OS and VERSION parameter). 
 
 A terminal starts. The lofar software is installed in */home/lofar/opt/lofar*. To run the tools, first source the _lofarinit.sh_ file in this directory. Now you are ready to go!    
