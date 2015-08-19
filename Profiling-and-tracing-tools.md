@@ -5,7 +5,9 @@
 * David Flater - Configuration of profiling tools for C/C++ applications under 64-bit Linux (2013); url: http://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1790.pdf    
 Update: oprofile spurious recusion bug has been solved; gcc 4.8 uses DWARF-4 by default and I am not sure if this has any consequences. 
 
-* http://www.admin-magazine.com/HPC/Articles/Profiling-Is-the-Key-to-Survival
+* Jeff Layton - Profiling Is the Key to Survival; url: http://www.admin-magazine.com/HPC/Articles/Profiling-Is-the-Key-to-Survival
+
+* Problems profiling OpenMP code: http://www.compunity.org/futures/omp-api.html
 
 ## General
 
