@@ -24,7 +24,7 @@ Also, as we use the same scripts for building Docker containers and to create de
 `source deploy.sh`
 
 Everything will be installed in the folder _${INSTALLDIR}_.     
-4. To test whether the install actually went fine you are advised to execute the integrationtests of casacore and lofar (if you use an rpm-based system, you can also execute the tests in log4cplus). To do so, execute the following commands (assuming that _${INSTALLDIR}_ is set to the same directory as in the deploy script
+4. To test whether the install actually went fine, you are advised to execute the integration tests of *casacore* and *lofar* (if you use an rpm-based system, you can also execute the tests in *log4cplus*). To do so, execute the following commands (assuming that _${INSTALLDIR}_ is set to the same directory as in the deploy script)
 
 `cd ${INSTALLDIR}/casacore/build`
 
