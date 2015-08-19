@@ -31,7 +31,7 @@ If the granularity is still too low, you may pass these options to achieve finer
 ### intel
 https://software.intel.com/en-us/articles/compiler-switches-for-intel-vtune-amplifier-xe-for-linux
 
-# Miscellaneous (rights to be granted) 
+# Miscellaneous 
 
 ## Test suite:    
 http://www.nist.gov/itl/ssd/cs/software-performance.cfm
