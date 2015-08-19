@@ -18,11 +18,14 @@ In this directory type
 `make script`,
 
 which will generate an install script called _deploy.sh_. Please note that this system has been designed to create an install script that can be used on a bare system. This means that first of all the script will try to install a lot of packages that most probably are already present on the system. It will also assume that you start as root, want to create a user called lofar and continue the build from there. *Please adapt the script to your needs before executing it.* It may especially be wise to check and adapt the _INSTALLDIR_ environment variable. Also you may notice that some things are done several times (like updating the package cache). This has to do with the fact that we use the same scripts for building Docker containers and to create deploy scripts. This causes some overhead, although the install itself is still the most time-consuming process.    
+
 3. Source the script by typing
 
 `source deploy.sh`
 
-Everything will be installed in the folder _${INSTALLDIR}_. To test whether the install actually went fine you are advised to execute the integrationtests of casacore and lofar (if you use an rpm-based system, you can also execute the tests in log4cplus). To do so, execute the following commands (assuming that _${INSTALLDIR}_ is set to the same directory as in the deploy script
+Everything will be installed in the folder _${INSTALLDIR}_.     
+
+4. To test whether the install actually went fine you are advised to execute the integrationtests of casacore and lofar (if you use an rpm-based system, you can also execute the tests in log4cplus). To do so, execute the following commands (assuming that _${INSTALLDIR}_ is set to the same directory as in the deploy script
 
 `cd ${INSTALLDIR}/casacore/build`
 
