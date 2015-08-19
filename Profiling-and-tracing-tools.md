@@ -1,6 +1,4 @@
-# Profiling
-
-## Reading
+# Reading
 
 * David Flater - Configuration of profiling tools for C/C++ applications under 64-bit Linux (2013); url: http://nvlpubs.nist.gov/nistpubs/TechnicalNotes/NIST.TN.1790.pdf    
 Update: oprofile spurious recusion bug has been solved; gcc 4.8 uses DWARF-4 by default and I am not sure if this has any consequences. 
@@ -9,9 +7,11 @@ Update: oprofile spurious recusion bug has been solved; gcc 4.8 uses DWARF-4 by 
 
 * Problems profiling OpenMP code: http://www.compunity.org/futures/omp-api.html and http://www.cs.rice.edu/~johnmc/papers/HPCToolkit-OpenMP-ICS-2013.pdf
 
-## General
+# General
 
-### Compiler options (gcc)
+## Compiler options 
+
+### gcc
 
 See https://github.com/jrfonseca/gprof2dot: 
 Use 
@@ -28,47 +28,46 @@ If the granularity is still too low, you may pass these options to achieve finer
 * -fno-default-inline : do not make member functions inline by default merely because they are defined inside the class scope
 * -fno-inline : do not pay attention to the inline keyword Note however that with these last options the timings of functions called many times will be distorted due to the function call overhead. This is particularly true for typical C++ code which expects that these optimizations to be done for decent performance.
 
-### Compiler options (intel)
+### intel
 https://software.intel.com/en-us/articles/compiler-switches-for-intel-vtune-amplifier-xe-for-linux
 
-## Miscellaneous (rights to be granted) 
+# Miscellaneous (rights to be granted) 
 
-### Test suite:    
+## Test suite:    
 http://www.nist.gov/itl/ssd/cs/software-performance.cfm
 
-### Settings:    
+## Settings:    
 '$ echo 0 > /proc/sys/kernel/kptr_restrict'   
 '$ echo -1 > /proc/sys/kernel/perf_event_paranoid' for rights for perf_events.    
 '$ echo 0 > /proc/sys/kernel/perf_cpu_time_max_percent' for throttling problem. See README of test suite http://www.nist.gov/itl/ssd/cs/software-performance.cfm.  
-
-
 
 ## Debug symbols to be installed
 
 
 
-## perf
+# perf
 
+## Installation 
 ### CentOS 7:   
-
 $ yum -y install perf
 
-## pmu-utils
+# pmu-utils
 
 "Collection of tools for profile collection and performance analysis on Intel CPUs on top of Linux perf."
 
-### Install
-
+## Installation 
 $ git clone https://github.com/andikleen/pmu-tools.git
 
-### Usage examples
+## Usage examples
 
 $ perf stat -I1000 -x, ./program.exe [args] &> outfile.txt    
 $ interval-plot.py outfile.txt
 
 
 
-## oprofile
+# oprofile
+
+## Installation 
 
 ### CentOS 7:
 
@@ -84,9 +83,11 @@ $ ./configure [--prefix=${INSTALLDIR}/oprofile-1.1.0]
 $ make; make install    
 If used --prefix option, $ export PATH=$PATH:${INSTALLDIR}/oprofile-1.1.0/bin/
 
-## hpctoolkit
+# hpctoolkit
 
 See: http://hpctoolkit.org/ and http://hpctoolkit.org/software-instructions.html
+
+## Installation 
 
 ### CentOS 7:     
 $ yum -y install make gcc gcc-c++ svn cmake autoconf patch openmpi-devel binutils-devel papi-devel      
@@ -107,16 +108,16 @@ Note: When I used PAPI, it compiled, but 'hpcrun' did *not* work! So I build it 
 
 $ export PATH=$PATH:\<hpctoolkit-install\>/bin
 
-### Usage:     
+## Usage:     
 To see support events: $ hpcrun -L   
 Without PAPI those are only: REALTIME, CPUTIME, WALLCLOCK, GA, IO, MEMLEAK, PTHREAD_WAIT, RETCNT, SYNC. (See '$hpcrun -L' for information.)    
 
 $ hpcrun -e WALLCLOCK \<program\> \<program-agrs\>    
 
 
-## Likwid: https://code.google.com/p/likwid/
+# Likwid: https://code.google.com/p/likwid/
 
-### likwid-perfscope: https://github.com/rrze-likwid/likwid/wiki/likwid-perfscope
+## likwid-perfscope: https://github.com/rrze-likwid/likwid/wiki/likwid-perfscope
 
 Needs feedGnuplot:     
 http://search.cpan.org/~dkogan/feedgnuplot-1.34/bin/feedgnuplot    
@@ -124,12 +125,12 @@ https://github.com/dkogan/feedgnuplot
 
 
 
-## Scalasca: http://www.scalasca.org
+# Scalasca: http://www.scalasca.org
 
 
 
 
-## TAU: http://tau.uoregon.edu
+# TAU: http://tau.uoregon.edu
 
 Bright Cluster Manager: http://www.brightcomputing.com/HPC-Cluster-Debuggers-Profilers
 
