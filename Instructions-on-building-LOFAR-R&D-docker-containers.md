@@ -2,7 +2,7 @@
 The code in this repository has been written so that one can create both a docker container running the LOFAR software in a given Linux distribution, and to create a build script for a given operating system. This page we cover the building of Docker containers. For build scripts, see [[Instructions on building LOFAR using build scripts]]
 
 ## Checking out the repository
-The first step is to check out the repository using the following git command:
+First, check out the repository using the following command:
 
 `git clone https://github.com/lofar-astron/lofar-profiling`.
 
