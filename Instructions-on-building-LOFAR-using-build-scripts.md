@@ -17,7 +17,9 @@ In this directory type
 
 `make script`,
 
-which generates an install script called _deploy.sh_. Please note that this system has been designed to create an install script that can be used on a bare system. Thus, the script tries to install packages that are (most probably) already present on the system. It also assumes that you start as root, wants to create a user called *lofar*, and continues the build from there. *Please adapt the script to your needs before executing it!* It may especially be wise to adapt the _INSTALLDIR_ environment variable.     
+which generates an install script called _deploy.sh_.   
+
+Please note that this system has been designed to create an install script that can be used on a bare system. Thus, the script tries to install packages that are (most probably) already present on the system. It also assumes that you start as root, wants to create a user called *lofar*, and continues the build from there. *Please adapt the script to your needs before executing it!* It may especially be wise to adapt the _INSTALLDIR_ environment variable.     
 Also, as we use the same scripts for building Docker containers and to create deploy scripts, you may notice that some things are done several times (like updating the package cache). This causes some overhead, although the install itself is still the most time-consuming process.    
 3. Source the script by typing
 
