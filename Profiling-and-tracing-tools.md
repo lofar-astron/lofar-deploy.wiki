@@ -58,11 +58,23 @@ $ yum -y install perf
 ## Installation 
 $ git clone https://github.com/andikleen/pmu-tools.git
 
+
+## Installation 
+$ git clone https://github.com/andikleen/pmu-tools.git
+
+(1) Run "event_download.py"
+(2) $ export PATH=path/to/pmu-tools:$PATH
+
+## Usage
+
+$ ocperf.py list    
+(list all events: perf events and architecture specific)
+
 ## Usage examples
 
-$ perf stat -I1000 -x, ./program.exe [args] &> outfile.txt    
-$ interval-plot.py outfile.txt
-
+### Track event over time: 
+$ [perf|ocperf.py] stat [-e eventlist] -I<interval in ms> -x, -o outfile ./main.x [args]
+$ interval-plot.py outfile
 
 
 # oprofile
