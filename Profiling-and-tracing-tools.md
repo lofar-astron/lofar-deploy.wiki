@@ -73,9 +73,12 @@ $ ocperf.py list
 ## Usage examples
 
 ### Track event over time: 
-$ [perf|ocperf.py] stat [-e eventlist] -I<interval in ms> -x, -o outfile ./main.x [args]
+$ [perf|ocperf.py] stat [-e eventlist] -I<interval in ms> -x, -o outfile ./main.x [args]    
 $ interval-plot.py outfile
 
+### Top-down analysis using toplev.py
+
+...    
 
 # oprofile
 
